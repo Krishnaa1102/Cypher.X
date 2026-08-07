@@ -1,1 +1,6 @@
-# Cypher.X
+- 👋 Hi, I’m @Cypher
+- 💻 I’m interested in Software Development, Web Development and Gaming
+- 🎮 I enjoy Gaming and building things with Code
+- 🚀 Currently learning and improving my Development skills
+- 🔗 Reach me on LinkedIn: https://www.linkedin.com/in/krishhna-yadav
+- 💻 Check out my projects on GitHub: https://github.com/Krishnaa1102
