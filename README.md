@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Cypher
+- 👋 Hi, I’m @krishna
 - 💻 I’m interested in Software Development, Web Development and Gaming
 - 🎮 I enjoy Gaming and building things with Code
 - 🚀 Currently learning and improving my Development skills
